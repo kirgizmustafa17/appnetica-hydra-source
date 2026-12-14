@@ -15267,7 +15267,7 @@
       ]
     },
     "blade-bones": {
-      "lastmod": "2026-06-14T12:58:00.060Z",
+      "lastmod": "2024-08-01T20:28:01.676Z",
       "items": [
         {
           "title": "Blade & Bones",
@@ -46569,7 +46569,7 @@
       ]
     },
     "blade-runner": {
-      "lastmod": "2026-01-08T09:01:00.760Z",
+      "lastmod": "2026-05-03T09:49:21.517Z",
       "items": [
         {
           "title": "Blade Runner",
@@ -105724,6 +105724,10 @@
           "uploadDate": "2026-12-13T09:02:27.986Z"
         }
       ]
+    },
+    "bioshock-legacy-edition-steam-dec": {
+      "lastmod": "2026-12-14T09:26:07.219Z",
+      "items": []
     }
   }
 }
