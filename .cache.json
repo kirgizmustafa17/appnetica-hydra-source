@@ -747,15 +747,15 @@
       ]
     },
     "neo-the-world-ends-with-you": {
-      "lastmod": "2026-10-09T20:41:07.703Z",
+      "lastmod": "2026-12-26T11:11:14.195Z",
       "items": [
         {
           "title": "NEO The World Ends with You",
           "fileSize": "12 GB",
           "uris": [
-            "https://cloud.mail.ru/public/wS3S/xWsU59wpY"
+            "https://cloud.mail.ru/public/j12V/ETcgaPced"
           ],
-          "uploadDate": "2026-10-09T20:40:49.806Z"
+          "uploadDate": "2026-12-26T11:11:14.164Z"
         }
       ]
     },
@@ -9803,7 +9803,7 @@
       ]
     },
     "the-dark-queen-of-mortholme": {
-      "lastmod": "2026-12-12T10:35:07.952Z",
+      "lastmod": "2026-12-26T08:07:05.922Z",
       "items": [
         {
           "title": "The Dark Queen of Mortholme",
@@ -9811,7 +9811,7 @@
           "uris": [
             "https://cloud.mail.ru/public/suWX/dn9vp3uEE"
           ],
-          "uploadDate": "2026-12-12T10:34:50.927Z"
+          "uploadDate": "2026-12-26T08:06:42.796Z"
         }
       ]
     },
@@ -11018,15 +11018,15 @@
       ]
     },
     "star-trek-voyager-across-the-unknown-steam": {
-      "lastmod": "2026-11-07T06:41:39.823Z",
+      "lastmod": "2026-12-26T12:46:35.883Z",
       "items": [
         {
           "title": "Star Trek Voyager Across the Unknown",
-          "fileSize": "10 GB",
+          "fileSize": "11 GB",
           "uris": [
             "https://cloud.mail.ru/public/9KSq/ce6unYdHq"
           ],
-          "uploadDate": "2026-11-07T06:41:39.776Z"
+          "uploadDate": "2026-12-26T12:46:35.823Z"
         }
       ]
     },
@@ -15275,7 +15275,7 @@
       ]
     },
     "blade-bones": {
-      "lastmod": "2024-08-01T20:28:01.676Z",
+      "lastmod": "2026-06-14T12:58:00.060Z",
       "items": [
         {
           "title": "Blade & Bones",
@@ -41509,7 +41509,7 @@
       ]
     },
     "the-chronicles-of-myrtana-archolos": {
-      "lastmod": "2026-12-25T16:54:38.248Z",
+      "lastmod": "2026-12-26T08:01:16.057Z",
       "items": [
         {
           "title": "The Chronicles Of Myrtana Archolos (MOD)",
@@ -41517,7 +41517,7 @@
           "uris": [
             "https://cloud.mail.ru/public/pSKg/h2tECLK63"
           ],
-          "uploadDate": "2026-12-25T16:54:27.295Z"
+          "uploadDate": "2026-12-26T08:01:15.983Z"
         },
         {
           "title": "The Chronicles Of Myrtana Archolos (MOD) [Bonus]",
@@ -41525,7 +41525,7 @@
           "uris": [
             "https://cloud.mail.ru/public/eh1v/pPXX62qZu"
           ],
-          "uploadDate": "2026-12-25T16:54:27.295Z"
+          "uploadDate": "2026-12-26T08:01:15.987Z"
         }
       ]
     },
@@ -46569,7 +46569,7 @@
       ]
     },
     "blade-runner": {
-      "lastmod": "2026-05-03T09:49:21.517Z",
+      "lastmod": "2026-01-08T09:01:00.760Z",
       "items": [
         {
           "title": "Blade Runner",
@@ -91375,7 +91375,7 @@
       ]
     },
     "divinity-original-sin-2": {
-      "lastmod": "2026-09-22T16:06:16.684Z",
+      "lastmod": "2026-12-26T10:36:30.418Z",
       "items": []
     },
     "divinity-original-sin-enhanced-edition": {
@@ -101234,15 +101234,15 @@
       ]
     },
     "silica-steam": {
-      "lastmod": "2026-11-27T11:29:39.815Z",
+      "lastmod": "2026-12-26T12:32:04.002Z",
       "items": [
         {
           "title": "Silica",
-          "fileSize": "43 GB",
+          "fileSize": "45 GB",
           "uris": [
             "https://cloud.mail.ru/public/A7Z8/Dd9SumJCn"
           ],
-          "uploadDate": "2026-11-27T11:29:33.044Z"
+          "uploadDate": "2026-12-26T12:29:12.112Z"
         }
       ]
     },
@@ -105996,6 +105996,31 @@
     "star-wars-squadrons-steam": {
       "lastmod": "2026-12-25T16:22:53.087Z",
       "items": []
+    },
+    "divinity-original-sin-2-dec": {
+      "lastmod": "2026-12-26T10:43:13.994Z",
+      "items": []
+    },
+    "priest-simulator-vampire-show": {
+      "lastmod": "2026-12-26T08:07:36.156Z",
+      "items": [
+        {
+          "title": "Priest Simulator Vampire Show",
+          "fileSize": "13 GB",
+          "uris": [
+            "https://cloud.mail.ru/public/dcER/vtjf5HJBa"
+          ],
+          "uploadDate": "2026-12-26T08:03:53.489Z"
+        },
+        {
+          "title": "Priest Simulator Vampire Show [Bonus]",
+          "fileSize": "70 MB",
+          "uris": [
+            "https://cloud.mail.ru/public/QeAk/zdD1MxBxH"
+          ],
+          "uploadDate": "2026-12-26T08:03:53.489Z"
+        }
+      ]
     }
   }
 }
