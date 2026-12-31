@@ -7895,15 +7895,23 @@
       ]
     },
     "mount-blade-ii-bannerlord": {
-      "lastmod": "2026-11-12T18:44:24.296Z",
+      "lastmod": "2026-12-31T08:08:57.320Z",
       "items": [
+        {
+          "title": "Mount & Blade II Bannerlord Digital Deluxe Edition",
+          "fileSize": "5 GB",
+          "uris": [
+            "https://cloud.mail.ru/public/h9Z5/hetMzeYSL"
+          ],
+          "uploadDate": "2026-12-31T08:08:33.031Z"
+        },
         {
           "title": "Mount & Blade II Bannerlord Digital Deluxe Edition",
           "fileSize": "78 GB",
           "uris": [
             "https://cloud.mail.ru/public/Vwoh/4YW1qK1g1"
           ],
-          "uploadDate": "2026-11-12T18:43:35.868Z"
+          "uploadDate": "2026-12-31T08:08:33.031Z"
         },
         {
           "title": "Mount & Blade II Bannerlord Digital Deluxe Edition [Bonus]",
@@ -7911,7 +7919,7 @@
           "uris": [
             "https://cloud.mail.ru/public/u8xB/27N1gQbXH"
           ],
-          "uploadDate": "2026-11-12T18:43:35.868Z"
+          "uploadDate": "2026-12-31T08:08:33.031Z"
         }
       ]
     },
@@ -8204,7 +8212,7 @@
       ]
     },
     "pathogenic": {
-      "lastmod": "2026-12-25T16:31:26.015Z",
+      "lastmod": "2026-12-31T08:11:52.618Z",
       "items": [
         {
           "title": "Pathogenic Supporter Edition",
@@ -8212,7 +8220,7 @@
           "uris": [
             "https://cloud.mail.ru/public/VckH/GTYD87uN9"
           ],
-          "uploadDate": "2026-12-25T16:30:44.564Z"
+          "uploadDate": "2026-12-31T08:11:30.269Z"
         },
         {
           "title": "Pathogenic Supporter Edition [Bonus]",
@@ -8220,7 +8228,7 @@
           "uris": [
             "https://cloud.mail.ru/public/X9Rg/3WmxuLj95"
           ],
-          "uploadDate": "2026-12-25T16:30:44.565Z"
+          "uploadDate": "2026-12-31T08:11:30.269Z"
         },
         {
           "title": "Pathogenic Supporter Edition [Mac]",
@@ -8228,7 +8236,7 @@
           "uris": [
             "https://cloud.mail.ru/public/1Ah3/jAyHxdtSu"
           ],
-          "uploadDate": "2026-12-25T16:30:44.564Z"
+          "uploadDate": "2026-12-31T08:11:30.269Z"
         },
         {
           "title": "Pathogenic Supporter Edition [Linux]",
@@ -8236,7 +8244,7 @@
           "uris": [
             "https://cloud.mail.ru/public/1Ah3/jAyHxdtSu"
           ],
-          "uploadDate": "2026-12-25T16:30:44.564Z"
+          "uploadDate": "2026-12-31T08:11:30.269Z"
         }
       ]
     },
@@ -10804,7 +10812,7 @@
       ]
     },
     "warhammer-40000-rogue-trader": {
-      "lastmod": "2026-12-25T18:04:31.959Z",
+      "lastmod": "2026-12-31T08:43:16.073Z",
       "items": [
         {
           "title": "Warhammer 40000 Rogue Trader Voidfarer Edition",
@@ -10812,7 +10820,7 @@
           "uris": [
             "https://cloud.mail.ru/public/T7A6/bYoNTEQGe"
           ],
-          "uploadDate": "2026-12-25T18:04:24.372Z"
+          "uploadDate": "2026-12-31T08:42:53.458Z"
         },
         {
           "title": "Warhammer 40000 Rogue Trader Voidfarer Edition [Bonus]",
@@ -10820,7 +10828,7 @@
           "uris": [
             "https://cloud.mail.ru/public/bVcV/Knr4Z6Psc"
           ],
-          "uploadDate": "2026-12-25T18:04:24.372Z"
+          "uploadDate": "2026-12-31T08:42:53.458Z"
         },
         {
           "title": "Warhammer 40000 Rogue Trader Voidfarer Edition [Mac]",
@@ -10828,7 +10836,7 @@
           "uris": [
             "https://cloud.mail.ru/public/xGPR/MzDx7PkQ3"
           ],
-          "uploadDate": "2026-12-25T18:04:24.372Z"
+          "uploadDate": "2026-12-31T08:42:53.459Z"
         }
       ]
     },
@@ -15275,7 +15283,7 @@
       ]
     },
     "blade-bones": {
-      "lastmod": "2024-08-01T20:28:01.676Z",
+      "lastmod": "2026-06-14T12:58:00.060Z",
       "items": [
         {
           "title": "Blade & Bones",
@@ -46543,7 +46551,7 @@
       ]
     },
     "blade-runner": {
-      "lastmod": "2026-05-03T09:49:21.517Z",
+      "lastmod": "2026-01-08T09:01:00.760Z",
       "items": [
         {
           "title": "Blade Runner",
@@ -102317,7 +102325,7 @@
       "items": []
     },
     "devilutionx": {
-      "lastmod": "2026-11-12T19:38:09.191Z",
+      "lastmod": "2026-12-31T07:19:46.598Z",
       "items": [
         {
           "title": "DevilutionX (MOD)",
@@ -102325,7 +102333,7 @@
           "uris": [
             "https://cloud.mail.ru/public/SiDK/BiSEupia3"
           ],
-          "uploadDate": "2026-11-12T19:34:44.403Z"
+          "uploadDate": "2026-12-31T07:19:28.288Z"
         }
       ]
     },
@@ -106098,6 +106106,10 @@
     },
     "helldivers-2-steam-dec": {
       "lastmod": "2026-12-28T12:55:55.962Z",
+      "items": []
+    },
+    "watch-dogs-2-steam-dec": {
+      "lastmod": "2026-12-31T07:48:58.728Z",
       "items": []
     }
   }
