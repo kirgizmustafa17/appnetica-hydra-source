@@ -5012,7 +5012,7 @@
       ]
     },
     "travellers-rest": {
-      "lastmod": "2026-12-29T17:12:50.165Z",
+      "lastmod": "2027-01-01T08:15:02.253Z",
       "items": [
         {
           "title": "Travellers Rest",
@@ -5020,7 +5020,7 @@
           "uris": [
             "https://cloud.mail.ru/public/tP4a/YHWnzbkJw"
           ],
-          "uploadDate": "2026-12-29T17:12:26.142Z"
+          "uploadDate": "2027-01-01T08:14:43.107Z"
         },
         {
           "title": "Travellers Rest [Bonus]",
@@ -5028,7 +5028,7 @@
           "uris": [
             "https://cloud.mail.ru/public/Ctg4/A3V3YxfD1"
           ],
-          "uploadDate": "2026-12-29T17:12:26.142Z"
+          "uploadDate": "2027-01-01T08:14:43.108Z"
         }
       ]
     },
@@ -5651,7 +5651,7 @@
       ]
     },
     "pompeii-the-legacy": {
-      "lastmod": "2026-09-04T14:15:19.008Z",
+      "lastmod": "2027-01-01T08:13:17.157Z",
       "items": [
         {
           "title": "Pompeii The Legacy",
@@ -5659,7 +5659,7 @@
           "uris": [
             "https://cloud.mail.ru/public/BNmJ/Zd8t6QZRg"
           ],
-          "uploadDate": "2026-09-04T14:14:59.862Z"
+          "uploadDate": "2027-01-01T08:12:46.742Z"
         },
         {
           "title": "Pompeii The Legacy [Bonus]",
@@ -5667,7 +5667,7 @@
           "uris": [
             "https://cloud.mail.ru/public/dvMo/dgca3fzue"
           ],
-          "uploadDate": "2026-09-04T14:14:59.863Z"
+          "uploadDate": "2027-01-01T08:12:46.742Z"
         }
       ]
     },
@@ -15283,7 +15283,7 @@
       ]
     },
     "blade-bones": {
-      "lastmod": "2026-06-14T12:58:00.060Z",
+      "lastmod": "2024-08-01T20:28:01.676Z",
       "items": [
         {
           "title": "Blade & Bones",
@@ -46551,7 +46551,7 @@
       ]
     },
     "blade-runner": {
-      "lastmod": "2026-01-08T09:01:00.760Z",
+      "lastmod": "2026-05-03T09:49:21.517Z",
       "items": [
         {
           "title": "Blade Runner",
@@ -88212,7 +88212,7 @@
       ]
     },
     "fishing-north-atlantic": {
-      "lastmod": "2026-12-29T16:53:16.280Z",
+      "lastmod": "2027-01-01T08:08:18.394Z",
       "items": [
         {
           "title": "Fishing North Atlantic",
@@ -88220,7 +88220,7 @@
           "uris": [
             "https://cloud.mail.ru/public/xXge/s1KJdwwuB"
           ],
-          "uploadDate": "2026-12-29T16:52:58.088Z"
+          "uploadDate": "2027-01-01T08:07:37.765Z"
         }
       ]
     },
@@ -106114,6 +106114,10 @@
     },
     "watch-dogs-legion-steam-dec": {
       "lastmod": "2026-12-31T17:34:17.074Z",
+      "items": []
+    },
+    "lost-judgment-steam": {
+      "lastmod": "2027-01-01T15:34:22.098Z",
       "items": []
     }
   }
